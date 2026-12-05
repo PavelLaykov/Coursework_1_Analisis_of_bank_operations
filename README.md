@@ -96,7 +96,7 @@
     4. **Клонируйте проект** из этого репозитория, используя в PyCharm 
     (в командной строке терминала) команду:
 
-    git clone https://github.com/git@github.com:PavelLaykov/coursework_1.git
+    git clone https://github.com/git@github.com:PavelLaykov/Coursework_1_Analisis_of_bank_operations.git
 
     5. **Инициализируйте виртуальное окружение** командой:
 
